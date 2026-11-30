@@ -3,52 +3,104 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DeliverMi Ecosystem — Legal &amp; Privacy Centre</title>
+  <title>DeliverMi Ecosystem — Android Apps &amp; Beta Downloads</title>
   <style>
     :root { --bg:#faf8f5; --card:#fff; --text:#111827; --muted:#4b5563; --border:#e5e7eb; --orange:#ea580c; --sky:#0284c7; }
     * { box-sizing:border-box; }
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-    main { max-width:860px; margin:0 auto; padding:48px 20px; }
-    .hero { background:#111827; color:#fff; border-radius:20px; padding:32px; margin-bottom:28px; }
-    .hero h1 { margin:0 0 8px; font-size:28px; }
+    main { max-width:920px; margin:0 auto; padding:40px 20px 64px; }
+    .hero { background:#111827; color:#fff; border-radius:24px; padding:32px; margin-bottom:28px; }
+    .hero h1 { margin:0 0 8px; font-size:30px; }
     .hero p { margin:0; color:#d1d5db; font-size:15px; }
-    .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; }
-    .card h2 { margin:0 0 6px; font-size:18px; }
-    .pkg { font-family:ui-monospace,SFMono-Regular,monospace; font-size:12px; color:var(--muted); margin-bottom:14px; }
-    a { display:block; margin:8px 0; font-weight:600; text-decoration:none; }
-    .orange a { color:var(--orange); }
-    .sky a { color:var(--sky); }
+    .grid { display:grid; gap:18px; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+    .head { display:flex; align-items:center; gap:14px; margin-bottom:12px; }
+    .head img { width:56px; height:56px; border-radius:14px; }
+    .card h2 { margin:0; font-size:18px; }
+    .ver { font-size:12px; color:var(--muted); }
+    .desc { font-size:14px; color:var(--muted); margin:0 0 16px; }
+    .btn { display:block; text-align:center; padding:11px 14px; border-radius:12px; font-weight:700; font-size:14px; text-decoration:none; margin-bottom:8px; }
+    .orange .btn-main { background:var(--orange); color:#fff; }
+    .sky .btn-main { background:var(--sky); color:#fff; }
+    .btn-ghost { border:1px solid var(--border); color:var(--text); background:#faf8f5; }
+    .links { margin-top:10px; display:flex; gap:14px; font-size:12px; }
+    .links a { color:var(--muted); text-decoration:underline; }
     footer { margin-top:28px; font-size:13px; color:var(--muted); }
   </style>
 </head>
 <body>
   <main>
     <section class="hero">
-      <h1>DeliverMi Ecosystem — Privacy &amp; Account Deletion</h1>
-      <p>Official Privacy Policy and Data Deletion pages for Google Play &amp; mobile users across Nigeria.</p>
+      <h1>DeliverMi Ecosystem — Android Apps &amp; Beta Testing</h1>
+      <p>Download the official signed Android APKs directly or join our Google Play Beta tests across ShopMi, DeliverMi, and RiderMi.</p>
     </section>
+
     <section class="grid">
       <div class="card orange">
-        <h2>ShopMi — Local Marketplace</h2>
-        <div class="pkg">com.delivermi.shopmi</div>
-        <a href="./shopmi/privacy.html">Privacy Policy &rarr;</a>
-        <a href="./shopmi/delete-account.html">Account Deletion &rarr;</a>
+        <div>
+          <div class="head">
+            <img src="./assets/icon-shopmi.png" alt="ShopMi" />
+            <div>
+              <h2>ShopMi</h2>
+              <div class="ver">v1.0.1 &bull; 16 MB APK</div>
+            </div>
+          </div>
+          <p class="desc">Verified Nigerian marketplace, luxury wig rentals, tech &amp; prepared meals.</p>
+        </div>
+        <div>
+          <a class="btn btn-main" href="./shopmi/download.html">Download &amp; Join Test</a>
+          <a class="btn btn-ghost" href="https://github.com/malcolmonix/delivermi-legal/releases/download/android-beta-v1/ShopMi-v1.0.1-release.apk">Direct APK Download</a>
+          <div class="links">
+            <a href="./shopmi/privacy.html">Privacy Policy</a>
+            <a href="./shopmi/delete-account.html">Delete Account</a>
+          </div>
+        </div>
       </div>
+
       <div class="card orange">
-        <h2>DeliverMi — Rides &amp; Delivery</h2>
-        <div class="pkg">com.delivermi.delivermi</div>
-        <a href="./delivermi/privacy.html">Privacy Policy &rarr;</a>
-        <a href="./delivermi/delete-account.html">Account Deletion &rarr;</a>
+        <div>
+          <div class="head">
+            <img src="./assets/icon-delivermi.png" alt="DeliverMi" />
+            <div>
+              <h2>DeliverMi</h2>
+              <div class="ver">v1.0.7 &bull; 7.4 MB APK</div>
+            </div>
+          </div>
+          <p class="desc">City rides (Keke, Car, Van), parcel dispatch &amp; ecosystem hub.</p>
+        </div>
+        <div>
+          <a class="btn btn-main" href="./delivermi/download.html">Download &amp; Join Test</a>
+          <a class="btn btn-ghost" href="https://github.com/malcolmonix/delivermi-legal/releases/download/android-beta-v1/DeliverMi-v1.0.7-release.apk">Direct APK Download</a>
+          <div class="links">
+            <a href="./delivermi/privacy.html">Privacy Policy</a>
+            <a href="./delivermi/delete-account.html">Delete Account</a>
+          </div>
+        </div>
       </div>
+
       <div class="card sky">
-        <h2>RiderMi — Driver &amp; Courier</h2>
-        <div class="pkg">com.delivermi.ridermi</div>
-        <a href="./ridermi/privacy.html">Privacy Policy &rarr;</a>
-        <a href="./ridermi/delete-account.html">Account Deletion &rarr;</a>
+        <div>
+          <div class="head">
+            <img src="./assets/icon-ridermi.png" alt="RiderMi" />
+            <div>
+              <h2>RiderMi</h2>
+              <div class="ver">v1.0.3 &bull; 4.7 MB APK</div>
+            </div>
+          </div>
+          <p class="desc">Driver &amp; courier partner app with live dispatch &amp; earnings history.</p>
+        </div>
+        <div>
+          <a class="btn btn-main" href="./ridermi/download.html">Download &amp; Join Test</a>
+          <a class="btn btn-ghost" href="https://github.com/malcolmonix/delivermi-legal/releases/download/android-beta-v1/RiderMi-v1.0.3-release.apk">Direct APK Download</a>
+          <div class="links">
+            <a href="./ridermi/privacy.html">Privacy Policy</a>
+            <a href="./ridermi/delete-account.html">Delete Account</a>
+          </div>
+        </div>
       </div>
     </section>
-    <footer>Contact: <a href="mailto:info@delivermi.ng" style="display:inline;color:#111827;">info@delivermi.ng</a> &bull; +2349074488669</footer>
+
+    <footer>Contact: <a href="mailto:info@delivermi.ng" style="color:#111827;">info@delivermi.ng</a> &bull; +2349074488669</footer>
   </main>
 </body>
 </html>
